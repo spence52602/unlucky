@@ -1,0 +1,418 @@
+/* Fonts */
+@font-face {
+	font-family: 'Louize';
+	src: url(../fonts/LouizeDisplay-Medium.ttf);
+}
+
+@font-face {
+	font-family: 'Neue Montreal';
+	src: url(../fonts/PPNeueMontreal-Semibold.otf);
+}
+
+/* Page */
+body {
+	background: #fcfcfa;
+}
+
+.page {
+	width: 1392px;
+	margin: 0 auto;
+}
+
+/*Text */
+p, a {
+	font-family: 'Neue Montreal';
+	font-size: 14px;
+	line-height: 20px;
+	letter-spacing: -0.14px;
+	color: #1b1b1b;
+	text-decoration: none;
+}
+
+/* Building blocks */
+.line {
+	height: 1px;
+	background: #1b1b1b;
+}
+
+.bar {
+	height: 10px;
+	background: #1b1b1b;
+}
+
+.headline {
+	height: 83px;
+	text-align: center;
+	overflow: hidden;
+}
+
+.word {
+	font-family: 'Louize';
+	font-size: 88px;
+	line-height: 83px;
+	letter-spacing: -1.76px;
+	position: relative;
+	top: 13px;
+}
+
+.item {
+	height: 27px;
+	display: flex;
+	justify-content: space-between;
+	overflow: hidden;
+}
+
+.item p, .item a {
+	font-size: 18px;
+	line-height: 27px;
+	letter-spacing: -0.27px;
+}
+
+
+/* Nav*/
+.nav {
+	height: 43px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/*Nav hover */
+.nav a {
+	transition: 0.4s;
+}
+
+.nav a:hover {
+	opacity: 0.3;
+	transition: 0.4s;
+}
+
+.nav .active {
+	color: #fcfcfa;
+	background: #1b1b1b;
+	padding: 0 7px;
+}
+
+
+/* Logo and facts */
+.top {
+	height: 152px;
+	position: relative;
+}
+
+.logo {
+	width: 904px;
+	position: absolute;
+	top: 26px;
+	left: 0;
+}
+
+.facts {
+	width: 330px;
+	position: absolute;
+	top: 24px;
+	right: 0;
+}
+
+.fact {
+	height: 25px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+
+/*Hero */
+.hero {
+	position: relative;
+}
+
+.one {
+	text-align: right;
+	padding-right: 770px;
+}
+
+.two {
+	text-align: left;
+	padding-left: 770px;
+}
+
+.photo {
+	width: 104px;
+	height: 150px;
+	object-fit: cover;
+	position: absolute;
+	z-index: 1;
+}
+
+.mirror {
+	top: 9px;
+	left: 644px;
+}
+
+.artist_1 {
+	top: 93px;
+	left: 0;
+}
+
+.artist_2 {
+	top: 177px;
+	left: 236px;
+}
+
+.artist_3 {
+	top: 177px;
+	right: 0;
+}
+
+.about {
+	display: block;
+	line-height: 44px;
+	text-align: center;
+}
+
+
+/* Works heading */
+.works {
+	margin-top: 96px;
+}
+
+.label {
+	height: 36px;
+	padding-top: 14px;
+	text-align: center;
+}
+
+.star {
+	margin: 0 20px;
+}
+
+/* Diagonal */
+.diagonal {
+	display: block;
+}
+
+.diagonal line {
+	stroke: #1b1b1b;
+	stroke-width: 1;
+	stroke-dasharray: 1402;
+}
+
+
+/* List */
+.ladder {
+	margin-bottom: 96px;
+	position: relative;
+}
+
+/* List hover names */
+.ladder p {
+	transition: opacity 0.4s;
+}
+
+.ladder:hover p {
+	opacity: 0.3;
+	transition: opacity 0.4s;
+}
+
+.ladder .item:hover p {
+	opacity: 1;
+	transition: opacity 0.4s;
+}
+
+/* List hover: pictures */
+.peek {
+	height: 138px;
+	position: absolute;
+	top: 84px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 1;
+	opacity: 0;
+	pointer-events: none;
+	transition: 0.4s;
+}
+
+.friday {
+	opacity: 1;
+}
+
+.ladder:hover .peek {
+	opacity: 0;
+	transition: 0.4s;
+}
+
+.ladder .item:hover .peek {
+	opacity: 1;
+	transition: 0.4s;
+}
+
+
+/* Paintings */
+.paintings {
+	padding-top: 28px;
+}
+
+.set {
+	display: flex;
+	align-items: flex-end;
+	gap: 24px;
+	margin-bottom: 96px;
+	pointer-events: none;
+}
+
+.painting {
+	position: relative;
+	pointer-events: auto;
+	transition: 0.4s;
+}
+
+.painting img {
+	display: block;
+	width: 100%;
+}
+
+.small {
+	width: 212px;
+}
+
+.large {
+	width: 448px;
+}
+
+.top_row {
+	align-self: flex-start;
+}
+
+.caption {
+	height: 22px;
+	margin-top: 14px;
+	padding-top: 2px;
+	border-top: 3px solid #1b1b1b;
+	border-bottom: 1px solid #1b1b1b;
+	display: flex;
+	justify-content: space-between;
+}
+
+.story {
+	height: 25px;
+	border-bottom: 1px solid #1b1b1b;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	opacity: 0;
+	transition: 0.4s;
+}
+
+.story img {
+	width: 15px;
+}
+
+/* Paintings hover */
+.set:hover .painting {
+	opacity: 0.3;
+	transition: 0.4s;
+}
+
+.set .painting:hover {
+	opacity: 1;
+	transition: 0.4s;
+}
+
+.painting:hover .story {
+	opacity: 1;
+	transition: 0.4s;
+}
+
+
+/* Footer */
+.end {
+	background: #1b1b1b;
+	padding: 28px 0 14px 0;
+}
+
+.end p, .end a {
+	color: #fcfcfa;
+}
+
+.end .line, .end .bar {
+	background: #fcfcfa;
+}
+
+.end .tickets {
+	display: block;
+	height: 182px;
+	position: relative;
+	overflow: hidden;
+	text-align: center;
+	transition: 0.4s;
+}
+
+.tickets .word {
+	font-size: 168px;
+	line-height: 182px;
+	letter-spacing: -3.36px;
+	top: 20px;
+	transition: color 0.4s;
+}
+
+.arrow {
+	position: absolute;
+	top: 112px;
+	right: 0;
+	transition: 0.4s;
+}
+
+/* TICKETS hover */
+.tickets:hover {
+	background: #fcfcfa;
+	transition: 0.4s;
+}
+
+.tickets:hover .word {
+	color: #1b1b1b;
+	transition: color 0.4s;
+}
+
+.tickets:hover .arrow {
+	filter: invert(1);
+	right: 24px;
+	transition: 0.4s;
+}
+
+.links {
+	margin: 28px 0 72px 0;
+	display: flex;
+	gap: 24px;
+}
+
+.column {
+	width: 684px;
+}
+
+/* Footer links hover */
+.item a {
+	transition: 0.4s;
+}
+
+.item a:hover {
+	opacity: 0.3;
+	transition: 0.4s;
+}
+
+.logo_white {
+	display: block;
+	width: 1392px;
+}
+
+.legal {
+	margin-top: 24px;
+	padding-top: 10px;
+	border-top: 1px solid #fcfcfa;
+	display: flex;
+	justify-content: space-between;
+}
